@@ -45,7 +45,7 @@ If you need a title tag in html file you need to add the same title in your conf
 ```html
 <title>clock</title>
 ```
-# Writing JavaScript
+## Writing JavaScript
 When you're writing JavaScript in your widget, there are some limitations and some useful features. The limitations stem from Electron's context isolation, which is implemented for security reasons.
 Context Isolation is a feature that ensures both your `preload` scripts and Electron's internal logic run in a separate context from the website you load in a [`webContents`](https://www.electronjs.org/docs/latest/api/web-contents). This is crucial for security as it prevents the website from accessing Electron internals or the powerful APIs your preload script has access to.
 
