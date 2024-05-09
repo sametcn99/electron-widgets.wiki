@@ -79,7 +79,7 @@ If you require a frameless window, window drag functionality will not work witho
 ## Transparent Window
 If you don't add `background-color` property to the `body` or `root` in your styles, the window will be transparent.
 
-# Best practice to render an array data
+## Best practice to render an array data
 ```html
 <!DOCTYPE html>
 <html lang="en">
