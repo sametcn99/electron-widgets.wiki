@@ -1,5 +1,5 @@
 # How to create your own widget
-# index.html
+## index.html
 Create an index.html in your `your-widget-name` folder
 ```html
 <!doctype html>
@@ -18,7 +18,7 @@ Create an index.html in your `your-widget-name` folder
 ```
 You can separate the styles and the script codes to another file and import to html file. (recommended)
 
-## Title Tag
+### Title Tag
 If you need a title tag in html file you need to add the same title in your config. For example:
 ```json
 {
@@ -61,7 +61,7 @@ However, there are some features available in the built-in preload script. You c
 
 Exploring the source code is indeed a great way to understand how things work. It allows you to dive deep into the implementation details, see how different components interact with each other, and gain insights into best practices and patterns used in the codebase.
 
-# Frameless Window
+## Frameless Window
 To create a frameless window, you need to change these keys in your `widgets.json` file like this:
 ```json
 "your-widget-name":  {
@@ -76,7 +76,7 @@ To create a frameless window, you need to change these keys in your `widgets.jso
 ```
 If you require a frameless window, window drag functionality will not work without some modification in your styles.css. You need to add `-webkit-app-region: drag;` to an element. However, when you add this to elements requiring user interaction, users will not be able to interact with those elements. To resolve this problem, you can add the drag property to text tags like `<h1>`, `<p>`, `<span>`, or similar elements.
 
-# Transparent Window
+## Transparent Window
 If you don't add `background-color` property to the `body` or `root` in your styles, the window will be transparent.
 
 # Best practice to render an array data
@@ -136,12 +136,12 @@ A function called renderItems takes an array (items) and a container (listContai
 
 Additionally, the use of querySelector suggests that elements within the cloned nodes can be selected and altered, offering more customization and control over the content displayed.
 
-# Developer Console
+## Developer Console
 To open the developer console in browser windows, you can usually focus the window and press the `F12` key or `CTRL + Shift + I`. This will open the developer tools panel where you can navigate to the "Console" tab to access the JavaScript console. From there, you can interact with the webpage, execute JavaScript code, and view console logs and errors.
 
 Using the developer console can significantly streamline the development process and help you build and debug web applications more effectively.
 
-# Responsive Design
+## Responsive Design
 Designing responsive widgets is crucial to ensure a seamless user experience across various screen sizes and resolutions. Here are some best practices to follow when designing responsive widgets for the Widget Windows Utility:
 
 1.  **Flexible Layouts:**  Use relative units like percentages instead of fixed units like pixels. This allows the widget to resize according to the window size.
