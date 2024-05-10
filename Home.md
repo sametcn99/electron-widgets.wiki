@@ -45,6 +45,7 @@ If you need a title tag in html file you need to add the same title in your conf
 ```html
 <title>clock</title>
 ```
+[Scroll to Top](#how-to-create-your-own-widget)
 ## Writing JavaScript
 When you're writing JavaScript in your widget, there are some limitations and some useful features. The limitations stem from Electron's context isolation, which is implemented for security reasons.
 Context Isolation is a feature that ensures both your `preload` scripts and Electron's internal logic run in a separate context from the website you load in a [`webContents`](https://www.electronjs.org/docs/latest/api/web-contents). This is crucial for security as it prevents the website from accessing Electron internals or the powerful APIs your preload script has access to.
@@ -78,6 +79,7 @@ If you require a frameless window, window drag functionality will not work witho
 
 ## Transparent Window
 If you don't add `background-color` property to the `body` or `root` in your styles, the window will be transparent.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Best practice to render an array data
 ```html
@@ -135,11 +137,13 @@ The code snippet allows dynamic display of an array's content as a list on a web
 A function called renderItems takes an array (items) and a container (listContainer) as parameters. It iterates over the array with forEach, creating a new list item for each element, assigning it the array element's value. This item is then cloned using cloneNode and appended to the list container. The use of cloneNode ensures each list item is independent, facilitating dynamic updates to the content when the page loads or the array changes.
 
 Additionally, the use of querySelector suggests that elements within the cloned nodes can be selected and altered, offering more customization and control over the content displayed.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Developer Console
 To open the developer console in browser windows, you can usually focus the window and press the `F12` key or `CTRL + Shift + I`. This will open the developer tools panel where you can navigate to the "Console" tab to access the JavaScript console. From there, you can interact with the webpage, execute JavaScript code, and view console logs and errors.
 
 Using the developer console can significantly streamline the development process and help you build and debug web applications more effectively.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Responsive Design
 Designing responsive widgets is crucial to ensure a seamless user experience across various screen sizes and resolutions. Here are some best practices to follow when designing responsive widgets for the Widget Windows Utility:
@@ -164,6 +168,7 @@ You can install your widget using the app's main window by clicking the `add wid
 Alternatively, you can manually move your created widget folder to the `electron-widgets` folder located in your Documents directory. Once the widget folder is placed there, you'll need to add your own configuration to the "widgets.json" file.
 
 Both methods offer flexibility in installing and configuring widgets, allowing you to customize their behavior according to your preferences.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Hot Reload
 The "Hot Reload" feature enables automatic reloading of all widgets within the application as you make changes to their code, ensuring that you can instantly view and assess the effects of your modifications.
