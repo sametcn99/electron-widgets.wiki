@@ -176,3 +176,24 @@ Both methods offer flexibility in installing and configuring widgets, allowing y
 ## Hot Reload
 The "Hot Reload" feature enables automatic reloading of all widgets within the application as you make changes to their code, ensuring that you can instantly view and assess the effects of your modifications.
 [Scroll to Top](#how-to-create-your-own-widget)
+
+## Widgets.json
+`widgets.json` is handling your widgets config. When widget is set visible, the application is reading config from widget.json and creating with it.
+### WidgetConfig types
+Avaible config types:
+```typescript
+interface WidgetConfig {
+  title: string;
+  visible: boolean;
+  created_at: string;
+  creator: string;
+  width: number;
+  height: number;
+  x: number;
+  y: number;
+  locked: boolean;
+  resizable: boolean;
+  alwaysOnTop: boolean;
+}
+```
+[Scroll to Top](#how-to-create-your-own-widget)
