@@ -61,6 +61,7 @@ However, there are some features available in the built-in preload script. You c
 - Opening external directories
 
 Exploring the source code is indeed a great way to understand how things work. It allows you to dive deep into the implementation details, see how different components interact with each other, and gain insights into best practices and patterns used in the codebase.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Frameless Window
 To create a frameless window, you need to change these keys in your `widgets.json` file like this:
@@ -76,6 +77,7 @@ To create a frameless window, you need to change these keys in your `widgets.jso
 }
 ```
 If you require a frameless window, window drag functionality will not work without some modification in your styles.css. You need to add `-webkit-app-region: drag;` to an element. However, when you add this to elements requiring user interaction, users will not be able to interact with those elements. To resolve this problem, you can add the drag property to text tags like `<h1>`, `<p>`, `<span>`, or similar elements.
+[Scroll to Top](#how-to-create-your-own-widget)
 
 ## Transparent Window
 If you don't add `background-color` property to the `body` or `root` in your styles, the window will be transparent.
@@ -172,3 +174,4 @@ Both methods offer flexibility in installing and configuring widgets, allowing y
 
 ## Hot Reload
 The "Hot Reload" feature enables automatic reloading of all widgets within the application as you make changes to their code, ensuring that you can instantly view and assess the effects of your modifications.
+[Scroll to Top](#how-to-create-your-own-widget)
