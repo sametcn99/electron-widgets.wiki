@@ -164,3 +164,6 @@ You can install your widget using the app's main window by clicking the `add wid
 Alternatively, you can manually move your created widget folder to the `electron-widgets` folder located in your Documents directory. Once the widget folder is placed there, you'll need to add your own configuration to the "widgets.json" file.
 
 Both methods offer flexibility in installing and configuring widgets, allowing you to customize their behavior according to your preferences.
+
+## Hot Reload
+The "Hot Reload" feature enables automatic reloading of all widgets within the application as you make changes to their code, ensuring that you can instantly view and assess the effects of your modifications.
