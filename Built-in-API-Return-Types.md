@@ -20,7 +20,7 @@ The `electronAPI` object extends the `Window` interface and provides a variety o
 
 ### External Links
 
-- **openExternal**: Opens an external URL in the default web browser.
+- **openExternal**: Opens an external URL in the default web browser or a file in OS.
   
   ```typescript
   openExternal: (url: string) => Promise<void>;
