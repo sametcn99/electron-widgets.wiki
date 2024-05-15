@@ -12,6 +12,7 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 - [Responsive Design](Responsive%20Design.md)
 - [Using Javascript](Using%20Javascript.md)
 - [Widgets Configuration](Widgets%20Configuration.md)
+- [Show Native Notifications](Show%20Native%20Notifications.md)
 
 ## Contributing
 
