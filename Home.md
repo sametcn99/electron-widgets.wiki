@@ -7,7 +7,7 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 - [Best Practice to Render an Array](Best-Practice-to-Render-an-Array)
 - [Developer Console](DeveloperConsole)
 - [Frameless Window](Frameless-Window)
-- [Frameless Window](index.html)
+- [index.html](index.html)
 - [Installation of a Widget](Installation-of-a-Widget)
 - [Responsive Design](Responsive-Design)
 - [Using Javascript](Using-Javascript)
