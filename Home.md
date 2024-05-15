@@ -16,6 +16,7 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 - [Built in API Return Types](Built-in-API-Return-Types)
 - [Creating a Custom Scrollbar](Creating-a-Custom-Scrollbar)
 - [Creating Subreddit Widget](Creating-Subreddit-Widget)
+- [Using Custom Data](Using-Custom-Data)
 
 ## Contributing
 
