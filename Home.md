@@ -5,14 +5,14 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 ## Table of Contents
 
 - [Best Practice to Render an Array](Best-Practice-to-Render-an-Array)
-- [Developer Console](Developer%20Console.md)
-- [Frameless Window](Frameless%20Window.md)
-- [Frameless Window](index.html.md)
-- [Installation of a Widget](Installation%20of%20a%20Widget.md)
-- [Responsive Design](Responsive%20Design.md)
-- [Using Javascript](Using%20Javascript.md)
-- [Widgets Configuration](Widgets%20Configuration.md)
-- [Show Native Notifications](Show%20Native%20Notifications.md)
+- [Developer Console](DeveloperConsole)
+- [Frameless Window](Frameless-Window)
+- [Frameless Window](index.html)
+- [Installation of a Widget](Installation-of-a-Widget)
+- [Responsive Design](Responsive-Design)
+- [Using Javascript](Using-Javascript)
+- [Widgets Configuration](Widgets-Configuration)
+- [Show Native Notifications](Show-Native-Notifications)
 
 ## Contributing
 
