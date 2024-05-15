@@ -4,7 +4,7 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 
 ## Table of Contents
 
-- [Best Practice to Render an Array](Best%20Practice%20to%20Render%20an%20Array)
+- [Best Practice to Render an Array](Best Practice to Render an Array)
 - [Developer Console](Developer%20Console.md)
 - [Frameless Window](Frameless%20Window.md)
 - [Frameless Window](index.html.md)
