@@ -26,24 +26,16 @@ If you need a title tag in html file you need to add the same title in your conf
 
 ```json
 {
-"clock":  {
-	"title":  "clock",
-	"visible":  false,
-	"created_at":  "24.03.2024",
-	"updated_at":  "24.03.2024",
-	"creator":  "sametcn99",
-	"width":  350,
-	"height":  200,
-	"transparent":  true,
-	"autoHideMenuBar":  true,
-	"titleBarStyle":  "hidden",
-	"resizable":  true,
-	"maximizable":  false,
-	"minimizable":  false,
-	"skipTaskbar":  true,
-	"thickFrame":  false,
-	"frame":  false,
-	"hasShadow":  false
+  "clock": {
+    "title": "clock",
+    "visible": false,
+    "locked": false,
+    "width": 366,
+    "height": 160,
+    "x": 511,
+    "y": 69,
+    "alwaysOnTop": false
+  }
 }
 ```
 
