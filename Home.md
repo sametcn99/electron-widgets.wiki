@@ -13,6 +13,7 @@ This wiki contains comprehensive documentation for our project. Here you'll find
 - [Using Javascript](Using-Javascript)
 - [Widgets Configuration](Widgets-Configuration)
 - [Show Native Notifications](Show-Native-Notifications)
+- [Built in API Return Types](Built-in-API-Return-Types)
 
 ## Contributing
 
