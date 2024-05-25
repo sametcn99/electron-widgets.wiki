@@ -156,7 +156,7 @@ try {
 1. **HTML and CSS**: The HTML file defines the structure of the page. The CSS file (styles.css) sets the style of the page. The page includes sections for the main header, content container, and a loading message.
 
 2. **JavaScript**: When the page loads, the `fetchDataAndUpdateUI` function runs. This function fetches the RSS feed from the subreddit and dynamically updates the page.
-   - **Fetching RSS Feed**: The `window.electronAPI.getRSSFeed` function is used to fetch the RSS feed.(or you can use my reddit rss api :) )
+   - **Fetching RSS Feed**: The `window.electronAPI.getRSSFeed` function is used to fetch the RSS feed.(or you can use my reddit rss api :)
    - **Updating the UI**: The UI is updated with the fetched data, and each item is added to the page.
    - **Automatic Reload**: The widget automatically reloads every hour.
    - **Scroll Functionality**: When the page is scrolled, the 'Scroll Top' button becomes visible after a certain position, and clicking it scrolls the page back to the top.
